@@ -1,0 +1,133 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Windows EXE",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-Command", "& { .\\venv\\Scripts\\Activate.ps1; python simple_build.py }"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build"
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "new"
+            }
+        },
+        {
+            "label": "Start Portable EXE",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-Command", "& { cd 'build_dist\\dist\\KIFF LangChain Agent'; .\\start.bat }"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build"
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "new"
+            },
+            "dependsOn": ["Build Windows EXE"]
+        },
+        {
+            "label": "Create ZIP Package",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-Command", "& { Compress-Archive -Path 'build_dist/dist' -DestinationPath 'deploy/KIFF-LangChain-portable.zip' -Force; Write-Host 'ZIP created: deploy/KIFF-LangChain-portable.zip' }"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build"
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false
+            },
+            "dependsOn": ["Build Windows EXE"]
+        },
+        {
+            "label": "Create NSIS Installer",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-Command", "& { $nsis = 'C:\\Program Files (x86)\\NSIS\\makensis.exe'; if (Test-Path $nsis) { & $nsis 'build_dist\\specs\\KIFF_installer.nsi'; Write-Host 'Installer created: deploy/KIFF-LangChain-1.0.0-Setup.exe' } else { Write-Host 'ERROR: NSIS not found. Install from: https://nsis.sourceforge.io' } }"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build"
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false
+            },
+            "dependsOn": ["Build Windows EXE"]
+        },
+        {
+            "label": "Build EXE + Package",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-Command", "& { .\\venv\\Scripts\\Activate.ps1; python simple_build.py; Write-Host ''; Write-Host '=== Creating ZIP Package ===' -ForegroundColor Green; Compress-Archive -Path 'build_dist/dist' -DestinationPath 'deploy/KIFF-LangChain-portable.zip' -Force; Write-Host 'Completed!' }"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build"
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "new"
+            }
+        },
+        {
+            "label": "Test Diagnostics",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-Command", "& { .\\venv\\Scripts\\Activate.ps1; .\\scripts\\diagnose_kiff.ps1 }"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "test"
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true
+            }
+        },
+        {
+            "label": "Start KIFF Streamlit App",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-Command", "& { .\\venv\\Scripts\\Activate.ps1; streamlit run streamlit_app_kiff.py }"],
+            "problemMatcher": [],
+            "isBackground": true,
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Install Dependencies",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-Command", "& { .\\venv\\Scripts\\Activate.ps1; pip install -r requirements_kiff.txt }"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build"
+            }
+        },
+        {
+            "label": "Create Document Folders",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-Command", "if(-not (Test-Path './documents/input')) { mkdir './documents/input' }; if(-not (Test-Path './documents/output')) { mkdir './documents/output' }"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build"
+            }
+        }
+    ]
+}

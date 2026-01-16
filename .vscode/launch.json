@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Streamlit KIFF App",
+            "type": "python",
+            "request": "launch",
+            "module": "streamlit",
+            "args": ["run", "streamlit_app_kiff.py"],
+            "jinja": true,
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Python: Server Manager Test",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/test_server_manager.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Python: LLM Client Test",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/test_llm_client.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

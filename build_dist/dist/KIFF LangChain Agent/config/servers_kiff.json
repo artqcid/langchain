@@ -1,0 +1,22 @@
+{
+  "llama_server": {
+    "port": 8080,
+    "launch_script": ".\\scripts\\launch_llama_server_kiff.ps1",
+    "stop_script": ".\\scripts\\stop_llama_server_kiff.ps1",
+    "health_check_url": "http://localhost:8080/health",
+    "completion_endpoint": "http://localhost:8080/completion",
+    "startup_timeout_seconds": 60,
+    "retry_attempts": 3,
+    "retry_delay_seconds": 2
+  },
+  "mcp_server": {
+    "launch_script": ".\\scripts\\launch_mcp_server_kiff.ps1",
+    "stop_script": ".\\scripts\\stop_mcp_server_kiff.ps1",
+    "context_sets_default": "C:\\mcp\\web_context_sets.json",
+    "context_sets_kiff": "C:\\mcp\\web_context_sets.kiff.json"
+  },
+  "documents": {
+    "input_directory": ".\\documents\\input",
+    "output_directory": ".\\documents\\output"
+  }
+}

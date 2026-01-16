@@ -1,0 +1,15 @@
+{
+  "app": {
+    "name": "KIFF LangChain Agent",
+    "version": "1.0.0"
+  },
+  "system": {
+    "os": "Windows 10/11",
+    "ram_gb": 8,
+    "disk_gb": 20
+  },
+  "ports": {
+    "streamlit": 8501,
+    "llama": 8080
+  }
+}

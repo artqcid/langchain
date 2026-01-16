@@ -1,0 +1,175 @@
+209 INFO: PyInstaller: 6.18.0, contrib hooks: 2025.11
+210 INFO: Python: 3.14.0
+241 INFO: Platform: Windows-11-10.0.26200-SP0
+242 INFO: Python environment: C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\venv
+243 INFO: wrote build_dist/specs\KIFF LangChain Agent.spec
+248 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Scripts\\pyinstaller.exe',
+ 'C:\\Python314\\python314.zip',
+ 'C:\\Python314\\DLLs',
+ 'C:\\Python314\\Lib',
+ 'C:\\Python314',
+ 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv',
+ 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages',
+ 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain']
+825 INFO: checking Analysis
+825 INFO: Building Analysis because Analysis-00.toc is non existent
+825 INFO: Looking for Python shared library...
+825 INFO: Using Python shared library: C:\Python314\python314.dll
+825 INFO: Running Analysis Analysis-00.toc
+825 INFO: Target bytecode optimization level: 0
+826 INFO: Initializing module dependency graph...
+827 INFO: Initializing module graph hook caches...
+844 INFO: Analyzing modules for base_library.zip ...
+2919 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3575 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4055 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4077 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7188 INFO: Caching module dependency graph...
+7233 INFO: Analyzing C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\streamlit_app_kiff.py
+7411 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7446 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8618 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8734 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9755 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9768 INFO: SetuptoolsInfo: initializing cached setuptools info...
+2800 WARNING: Failed to collect submodules for 'setuptools._vendor.packaging.licenses' because importing 'setuptools._vendor.packaging.licenses' raised: ModuleNotFoundError: No module named 'packaging.licenses'
+15120 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16292 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+18738 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+19206 INFO: Processing standard module hook 'hook-jinja2.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+20136 INFO: Processing standard module hook 'hook-altair.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+20282 INFO: Processing standard module hook 'hook-jsonschema.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+21078 INFO: Processing standard module hook 'hook-jsonschema_specifications.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+21114 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21121 INFO: Processing standard module hook 'hook-importlib_resources.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21173 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21179 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+21187 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21211 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21333 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21339 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+21352 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21358 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+21692 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21886 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+21904 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21910 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+22148 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+22155 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+22192 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+22545 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+22551 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+23251 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+23257 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+23588 INFO: Processing standard module hook 'hook-urllib3.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+24354 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+24495 INFO: Processing standard module hook 'hook-narwhals.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+24537 INFO: Processing standard module hook 'hook-pandas.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+29211 INFO: Processing standard module hook 'hook-pytz.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+31223 INFO: Processing standard module hook 'hook-pyarrow.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+33571 INFO: Processing standard module hook 'hook-pandas.io.formats.style.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36736 INFO: Processing standard module hook 'hook-pandas.plotting.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+37540 INFO: Processing standard module hook 'hook-openpyxl.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+37593 INFO: Processing standard module hook 'hook-lxml.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+38078 INFO: Processing standard module hook 'hook-lxml.etree.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+38319 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+38774 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+38928 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39703 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+41478 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+41965 INFO: Processing standard module hook 'hook-pandas.io.clipboard.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+42462 INFO: Processing standard module hook 'hook-dateutil.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+42657 INFO: Processing pre-safe-import-module hook 'hook-six.moves.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+43202 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+51278 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+52497 INFO: Processing standard module hook 'hook-pydantic.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\venv\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  __import__(name)
+53943 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+56952 INFO: Processing standard module hook 'hook-anyio.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+59854 INFO: Processing standard module hook 'hook-langchain.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+59877 INFO: Processing standard module hook 'hook-orjson.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+61382 INFO: Processing standard module hook 'hook-docx.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+62291 INFO: Processing module hooks (post-graph stage)...
+62839 INFO: Processing standard module hook 'hook-lxml.isoschematron.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+63003 INFO: Processing standard module hook 'hook-pycparser.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+65189 WARNING: Hidden import "importlib_resources.trees" not found!
+65597 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+65762 INFO: Processing standard module hook 'hook-lxml.objectify.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+65764 INFO: Processing standard module hook 'hook-tzdata.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+66415 INFO: Performing binary vs. data reclassification (1901 entries)
+66873 INFO: Looking for ctypes DLLs
+67017 INFO: Analyzing run-time hooks ...
+67030 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+67034 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+67037 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+67040 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+67126 INFO: Creating base_library.zip...
+67153 INFO: Looking for dynamic libraries
+Could not find an up-to-date installation of `packaging`. License expressions might not be validated. To enforce validation, please install `packaging>=24.2`.
+C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\venv\Lib\site-packages\PyInstaller\building\build_main.py:227: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  __import__(package)
+75492 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\pandas.libs', 'C:\\Users\\marku\\Documents\\GitHub\\artqcid\\ai-projects\\langchain\\venv\\Lib\\site-packages\\pyarrow.libs']
+75492 INFO: Extra DLL search directories (PATH): []
+77409 INFO: Warnings written to C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\build_dist\work\KIFF LangChain Agent\warn-KIFF LangChain Agent.txt
+77663 INFO: Graph cross-reference written to C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\build_dist\work\KIFF LangChain Agent\xref-KIFF LangChain Agent.html
+77780 INFO: checking PYZ
+77780 INFO: Building PYZ because PYZ-00.toc is non existent
+77780 INFO: Building PYZ (ZlibArchive) C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\build_dist\work\KIFF LangChain Agent\PYZ-00.pyz
+79347 INFO: Building PYZ (ZlibArchive) C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\build_dist\work\KIFF LangChain Agent\PYZ-00.pyz completed successfully.
+79416 INFO: checking PKG
+79416 INFO: Building PKG because PKG-00.toc is non existent
+79416 INFO: Building PKG (CArchive) KIFF LangChain Agent.pkg
+79471 INFO: Building PKG (CArchive) KIFF LangChain Agent.pkg completed successfully.
+79472 INFO: Bootloader C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+79472 INFO: checking EXE
+79472 INFO: Building EXE because EXE-00.toc is non existent
+79472 INFO: Building EXE from EXE-00.toc
+79473 INFO: Copying bootloader EXE to C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\build_dist\work\KIFF LangChain Agent\KIFF LangChain Agent.exe
+79525 INFO: Copying icon to EXE
+79531 INFO: Copying 0 resources to EXE
+79531 INFO: Embedding manifest in EXE
+79537 INFO: Appending PKG archive to EXE
+79559 INFO: Fixing EXE headers
+79767 INFO: Building EXE from EXE-00.toc completed successfully.
+79784 INFO: checking COLLECT
+79784 INFO: Building COLLECT because COLLECT-00.toc is non existent
+79784 INFO: Building COLLECT COLLECT-00.toc
+82595 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+82644 INFO: Build complete! The results are available in: C:\Users\marku\Documents\GitHub\artqcid\ai-projects\langchain\build_dist\dist
+
+============================================================
+KIFF LangChain - Simple EXE Builder
+============================================================
+
+[1] Cleanup...
+    OK
+
+[2] Setup...
+    OK
+
+[3] Building EXE...
+    This may take a few minutes...
+
+    OK
+
+[4] Copy resources...
+    - config
+    - scripts
+    - documents
+    OK
+
+[5] Create launcher...
+    OK
+
+[6] Create config...
+    OK
+
+============================================================
+BUILD SUCCESS!
+============================================================
+
+Location: build_dist\dist\KIFF LangChain Agent
+To test:  build_dist\dist\KIFF LangChain Agent/start.bat
+
