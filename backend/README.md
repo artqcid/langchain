@@ -1,116 +1,116 @@
-# KIFF Backend API
+# KIFF AI Backend
 
-FastAPI-basiertes REST-Backend für den KIFF LangChain Agent.
+FastAPI Backend for the KIFF LangChain Agent with RAG, MCP integration, and LLM orchestration.
 
-## Schnellstart
+## Features
 
-```powershell
-# Virtuelle Umgebung aktivieren
-.\venv\Scripts\Activate.ps1
+- 🚀 FastAPI with OpenAPI/Swagger documentation
+- 💬 Chat orchestration with llama.cpp integration
+- 🔍 RAG (Retrieval-Augmented Generation) with Qdrant
+- 🌐 MCP (Model Context Protocol) for web context
+- 📁 Document management and processing
+- ⚙️ Profile and configuration management
 
-# Dependencies installieren (falls nicht vorhanden)
-pip install -r requirements_kiff.txt
+## Tech Stack
 
-# API Server starten
-cd backend/api
-python main.py
-```
+- Python 3.11+
+- FastAPI
+- Pydantic (Type safety)
+- Qdrant (Vector database)
+- llama.cpp (LLM inference)
 
-API verfügbar unter:
-- http://localhost:8000
-- Swagger Docs: http://localhost:8000/docs
-
-## Struktur
+## Project Structure
 
 ```
 backend/
-├── api/              # FastAPI Anwendung
-│   ├── main.py       # Haupteinstieg
-│   └── v1/           # API Version 1
-│       ├── models.py    # Pydantic Models
-│       ├── health.py    # Health & Status
-│       ├── config.py    # Konfiguration
-│       ├── chat.py      # Chat-Funktionen
-│       └── documents.py # Dokument-Verwaltung
-├── core/             # Business-Logik
-└── adapters/         # Externe Services
+├── api/              # FastAPI application
+│   ├── main.py       # App entry point
+│   ├── models.py     # Pydantic models
+│   └── v1/           # API v1 endpoints
+│       ├── chat.py
+│       ├── config.py
+│       ├── documents.py
+│       ├── health.py
+│       ├── mcp.py
+│       └── rag.py
+├── core/             # Business logic
+├── adapters/         # External integrations
+└── README.md
 ```
 
-## Hauptfunktionen
+## Development
 
-- ✅ **Chat API** - Konversation mit LLM
-- ✅ **Config API** - Modelle und Profile verwalten
-- ✅ **Documents API** - Dokument-Upload/Verwaltung
-- ✅ **Health API** - System-Status prüfen
-- 🔄 **RAG API** - Retrieval-Augmented Generation (in Planung)
-- 🔄 **MCP API** - Model Context Protocol (in Planung)
+### Prerequisites
 
-## Entwicklung
+- Python 3.11 or higher
+- Virtual environment (venv)
 
-### Lokaler Server mit Auto-Reload
+### Setup
 
 ```bash
-uvicorn backend.api.main:app --reload --host 0.0.0.0 --port 8000
+# Create and activate virtual environment (in main project root)
+python -m venv venv
+.\venv\Scripts\Activate.ps1  # Windows
+# or
+source venv/bin/activate     # Linux/Mac
+
+# Install dependencies
+pip install -r requirements_kiff.txt
 ```
 
-### Tests
+### Run Development Server
 
 ```bash
-pytest backend/tests/
+# From backend/api directory
+cd backend/api
+uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
-### OpenAPI Schema exportieren
+Access:
+- **API**: http://localhost:8000
+- **Swagger Docs**: http://localhost:8000/docs
+- **OpenAPI Schema**: http://localhost:8000/openapi.json
+
+## API Endpoints
+
+### v1 Endpoints
+
+- `GET /api/v1/health` - Health check
+- `GET /api/v1/status` - System status (LLM, Qdrant, MCP)
+- `POST /api/v1/chat` - Chat with LLM
+- `GET /api/v1/config/current` - Get current configuration
+- `GET /api/v1/config/profiles` - List available profiles
+- `GET/POST /api/v1/documents` - Document management
+- `POST /api/v1/rag/index` - Build RAG index
+- `POST /api/v1/rag/query` - Query with RAG
+- `GET /api/v1/mcp/context` - Get MCP context
+
+## Docker
 
 ```bash
-curl http://localhost:8000/api/v1/openapi.json > openapi.json
+# Build image
+docker build -t kiff-ai-backend .
+
+# Run container
+docker run -p 8000:8000 kiff-ai-backend
 ```
 
-## Integration mit Frontend
+## Usage as Git Submodule
 
-Das Frontend (Vue.js) kommuniziert über diese API:
-
-```typescript
-// Beispiel: Chat-Nachricht senden
-const response = await fetch('http://localhost:8000/api/v1/chat/messages', {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json' },
-  body: JSON.stringify({
-    message: 'Hallo!',
-    profile: 'default'
-  })
-})
-```
-
-Siehe [VUE_FRONTEND_SETUP.md](../VUE_FRONTEND_SETUP.md) für Details.
-
-## Dokumentation
-
-- [API_DOCUMENTATION.md](../API_DOCUMENTATION.md) - Vollständige API-Referenz
-- [VUE_FRONTEND_SETUP.md](../VUE_FRONTEND_SETUP.md) - Frontend-Integration
-
-## Deployment
-
-### Docker
-
-```dockerfile
-FROM python:3.11-slim
-WORKDIR /app
-COPY requirements_kiff.txt .
-RUN pip install --no-cache-dir -r requirements_kiff.txt
-COPY . .
-CMD ["uvicorn", "backend.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
-```
-
-### Cloud Run
+This repository is designed to be used as a Git submodule:
 
 ```bash
-gcloud run deploy kiff-api \
-  --source . \
-  --platform managed \
-  --region europe-west1 \
-  --allow-unauthenticated
+# In deployment repo
+git submodule add https://github.com/YOUR_USERNAME/kiff-ai-backend.git backend
+git submodule update --init --recursive
 ```
 
-## Lizenz
+## Environment Variables
 
-[Bestehende Projektlizenz]
+- `QDRANT_URL` - Qdrant server URL (default: http://localhost:6333)
+- `LLM_SERVER_URL` - llama.cpp server URL
+- `MCP_SERVER_URL` - MCP server URL
+
+## License
+
+Private project
